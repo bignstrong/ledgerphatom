@@ -1,0 +1,17 @@
+# Секреты — не коммитить
+.env
+
+# Данные и артефакты
+data/
+models/
+logs/
+
+# Python
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+
+# IDE
+.idea
+.vscode

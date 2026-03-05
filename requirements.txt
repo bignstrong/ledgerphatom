@@ -1,0 +1,20 @@
+# Phase 1–2 — Data + Features (BingX)
+requests>=2.31.0
+psycopg[binary]>=3.1.0
+python-dotenv>=1.0.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+
+# Phase 3 — ML Model
+xgboost>=2.0.0
+scikit-learn>=1.4.0
+joblib>=1.3.0
+
+# Phase 3 — OpenAI LLM
+openai>=1.12.0
+
+# Phase 6 — Telegram Bot
+aiogram>=3.0
+
+# BingX trading (CCXT — reliable auth)
+ccxt>=4.0.0
